@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Règles de Base en Mathématiques - Lire et Ecrire Brabant Wallon</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="floating-elements">
+        <div class="floating-circle circle1"></div>
+        <div class="floating-circle circle2"></div>
+        <div class="floating-circle circle3"></div>
+        <div class="floating-circle circle4"></div>
+        <div class="floating-circle circle5"></div>
+        <div class="floating-circle circle6"></div>
+        <div class="floating-circle circle7"></div>
+        <div class="floating-circle circle8"></div>
+    </div>
+
+    <div class="container">
+        <header>
+            <h1>Règles de Base en Mathématiques</h1>
+            <p class="subtitle">Approche Émancipatrice - Lire et Ecrire Brabant Wallon</p>
+        </header>
+
+        <div class="intro">
+            <h2>Pourquoi les mathématiques ?</h2>
+            <p>Les mathématiques ne sont pas qu'un ensemble de règles abstraites. Elles sont un <strong>outil d'émancipation</strong> qui nous permet de :</p>
+            <ul>
+                <li>Comprendre et analyser notre environnement économique et social</li>
+                <li>Développer notre esprit critique face aux chiffres qu'on nous présente</li>
+                <li>Prendre le pouvoir sur notre vie quotidienne (budget, consommation, droits)</li>
+                <li>Participer activement aux débats de société qui nous concernent</li>
+            </ul>
+        </div>
+
+        <div class="rules-grid">
+            <div class="rule-card">
+                <h3><span class="operation-symbol">+</span>Addition</h3>
+                <p><strong>Assembler, réunir</strong></p>
+                <div class="example">15 + 23 = 38</div>
+                <div class="property">💡 Propriété : l'ordre ne change pas le résultat<br>(15 + 23 = 23 + 15)</div>
+            </div>
+
+            <div class="rule-card">
+                <h3><span class="operation-symbol">−</span>Soustraction</h3>
+                <p><strong>Enlever, comparer</strong></p>
+                <div class="example">50 - 18 = 32</div>
+                <div class="property">⚠️ Attention : l'ordre compte !<br>(50 - 18 ≠ 18 - 50)</div>
+            </div>
+
+            <div class="rule-card">
+                <h3><span class="operation-symbol">×</span>Multiplication</h3>
+                <p><strong>Addition répétée</strong></p>
+                <div class="example">7 × 4 = 7 + 7 + 7 + 7 = 28</div>
+                <div class="property">💡 Propriété : l'ordre ne change pas le résultat<br>(7 × 4 = 4 × 7)</div>
+            </div>
+
+            <div class="rule-card">
+                <h3><span class="operation-symbol">÷</span>Division</h3>
+                <p><strong>Partage équitable</strong></p>
+                <div class="example">24 ÷ 6 = 4<br>(24 partagé en 6 parts égales)</div>
+                <div class="property">📌 Le reste : si 25 ÷ 6 = 4 reste 1</div>
+            </div>
+        </div>
+
+        <div class="order-section">
+            <h3>Ordre des Opérations</h3>
+            <ol class="order-list">
+                <li><strong>Parenthèses d'abord</strong><br>
+                    <code>(5 + 3) × 2 = 8 × 2 = 16</code></li>
+                <li><strong>Multiplication et division</strong> (de gauche à droite)</li>
+                <li><strong>Addition et soustraction</strong> (de gauche à droite)</li>
+            </ol>
+        </div>
+
+        <div class="exercises-section">
+            <h2>📚 Exercices Pratiques</h2>
+            <p style="text-align: center; font-size: 1.1rem; color: #666; margin-bottom: 20px;">
+                Cliquez sur un exercice pour le télécharger et l'imprimer
+            </p>
+
+            <div class="exercise-grid">
+                <div class="exercise-card" onclick="downloadExercise('exercice1')">
+                    <h3>Exercice 1</h3>
+                    <p>Budget Familial et Droits Sociaux</p>
+                    <p style="font-size: 0.8rem; font-style: italic;">"Apprendre à calculer pour... gérer son budget et défendre ses droits"</p>
+                    <a href="#" class="download-btn" onclick="event.stopPropagation(); downloadExercise('exercice1')">📥 Télécharger PDF</a>
+                </div>
+
+                <div class="exercise-card" onclick="downloadExercise('exercice2')">
+                    <h3>Exercice 2</h3>
+                    <p>Comprendre les Statistiques du Chômage</p>
+                    <p style="font-size: 0.8rem; font-style: italic;">"Apprendre à calculer pour... comprendre le monde dans lequel on vit"</p>
+                    <a href="#" class="download-btn" onclick="event.stopPropagation(); downloadExercise('exercice2')">📥 Télécharger PDF</a>
+                </div>
+
+                <div class="exercise-card" onclick="downloadExercise('exercice3')">
+                    <h3>Exercice 3</h3>
+                    <p>Coût de la Vie et Pouvoir d'Achat</p>
+                    <p style="font-size: 0.8rem; font-style: italic;">"Apprendre à calculer pour... défendre nos conditions de vie"</p>
+                    <a href="#" class="download-btn" onclick="event.stopPropagation(); downloadExercise('exercice3')">📥 Télécharger PDF</a>
+                </div>
+
+                <div class="exercise-card" onclick="downloadExercise('exercice4')">
+                    <h3>Exercice 4</h3>
+                    <p>Organisation Collective et Répartition</p>
+                    <p style="font-size: 0.8rem; font-style: italic;">"Apprendre à calculer pour... organiser l'entraide et la solidarité"</p>
+                    <a href="#" class="download-btn" onclick="event.stopPropagation(); downloadExercise('exercice4')">📥 Télécharger PDF</a>
+                </div>
+
+                <div class="exercise-card" onclick="downloadExercise('exercice5')">
+                    <h3>Exercice 5</h3>
+                    <p>Horaires de Travail et Droits des Travailleurs</p>
+                    <p style="font-size: 0.8rem; font-style: italic;">"Apprendre à calculer pour... défendre nos droits au travail"</p>
+                    <a href="#" class="download-btn" onclick="event.stopPropagation(); downloadExercise('exercice5')">📥 Télécharger PDF</a>
+                </div>
+
+                <div class="exercise-card" onclick="downloadExercise('exercice6')">
+                    <h3>Exercice 6</h3>
+                    <p>Crédit et Endettement - Décrypter les Pièges</p>
+                    <p style="font-size: 0.8rem; font-style: italic;">"Apprendre à calculer pour... se protéger des abus financiers"</p>
+                    <a href="#" class="download-btn" onclick="event.stopPropagation(); downloadExercise('exercice6')">📥 Télécharger PDF</a>
+                </div>
+
+                <div class="exercise-card" onclick="downloadExercise('exercice7')">
+                    <h3>Exercice 7</h3>
+                    <p>Inégalités Salariales Hommes-Femmes</p>
+                    <p style="font-size: 0.8rem; font-style: italic;">"Apprendre à calculer pour... lutter contre les discriminations"</p>
+                    <a href="#" class="download-btn" onclick="event.stopPropagation(); downloadExercise('exercice7')">📥 Télécharger PDF</a>
+                </div>
+
+                <div class="exercise-card" onclick="downloadExercise('exercice8')">
+                    <h3>Exercice 8</h3>
+                    <p>Consommation Énergétique et Justice Climatique</p>
+                    <p style="font-size: 0.8rem; font-style: italic;">"Apprendre à calculer pour... comprendre les enjeux écologiques et sociaux"</p>
+                    <a href="#" class="download-btn" onclick="event.stopPropagation(); downloadExercise('exercice8')">📥 Télécharger PDF</a>
+                </div>
+
+                <!--<div class="exercise-card" onclick="downloadAllExercises()">
+                    <h3>📦 Pack Complet</h3>
+                    <p>Tous les exercices + Solutions</p>
+                    <p style="font-size: 0.8rem; font-style: italic;">Les 5 exercices et le guide pédagogique</p>
+                    <a href="#" class="download-btn" onclick="event.stopPropagation(); downloadAllExercises('exercice6')">📥 Télécharger Tout</a>
+                </div>-->
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="formateur-info">
+                <div class="formateur-title">👨‍🏫 Votre Formateur</div>
+
+                <div class="contact-grid">
+                    <div class="contact-card">
+                        <span class="contact-icon">📧</span>
+                        <div class="contact-title">E-mail</div>
+                        <div class="contact-info">
+                            <a href="mailto:gregory.guellet@lire-et-ecrire.be">gregory.guellet@lire-et-ecrire.be</a>
+                        </div>
+                    </div>
+
+                    <div class="contact-card">
+                        <span class="contact-icon">📱</span>
+                        <div class="contact-title">Téléphone</div>
+                        <div class="contact-info">
+                            <a href="https://wa.me/32478803385" target="_blank">0478 80 33 85</a>
+                        </div>
+                    </div>
+
+                    <div class="contact-card">
+                        <span class="contact-icon">📘</span>
+                        <div class="contact-title">Facebook</div>
+                        <div class="contact-info">
+                            <a href="https://www.facebook.com/LireetEcrireBrabantWallon/" target="_blank">
+                                Lire et Écrire Brabant wallon
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="horaires-section">
+                    <div class="horaires-title">📅 Horaires de disponibilité</div>
+                    <div class="horaires-grid">
+                        <div class="horaire-item">
+                            <div class="horaire-type">🎓 En Formation</div>
+                            <div class="horaire-details">
+                                Lundi & Jeudi<br>
+                                9h00 - 15h00
+                            </div>
+                        </div>
+
+                        <div class="horaire-item">
+                            <div class="horaire-type">💬 Disponibilité</div>
+                            <div class="horaire-details">
+                                Lundi : 15h00 - 15h30<br>
+                                Mercredi : 9h00 - 15h30 (sauf exceptions)<br>
+                                Jeudi : 15h00 - 15h30
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div style="margin-top: 30px; padding: 20px; background: rgba(255,255,255,0.1); border-radius: 10px;">
+                    <h3 style="color: #3498db; margin-bottom: 15px;">🏢 Lire et Écrire Brabant wallon</h3>
+                    <p style="font-size: 1.1em; line-height: 1.6;">
+                        Formation en alphabétisation et mathématiques<br>
+                        Accompagnement personnalisé • Apprentissage adapté • Progression à votre rythme
+                    </p>
+                </div>
+
+                <div class="footer-logo" style="margin-top: 20px;">Lire et Ecrire</div>
+                <p>"Apprendre à calculer pour prendre le pouvoir sur sa vie, son milieu et son environnement."</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function downloadExercise(exerciceId) {
+            // URLs vers les fichiers PDF des exercices
+            const exerciseUrls = {
+                'exercice1': 'exercices/exercice1-budget-familial.pdf',
+                'exercice2': 'exercices/exercice2-statistiques-chomage.pdf',
+                'exercice3': 'exercices/exercice3-cout-de-la-vie.pdf',
+                'exercice4': 'exercices/exercice4-organisation-collective.pdf',
+                'exercice5': 'exercices/exercice5-horaires-travail.pdf',
+                'exercice6': 'exercices/exercice6-credit-et-endettement.pdf',
+                'exercice7': 'exercices/exercice7-inegalites-salariales.pdf',
+                'exercice8': 'exercices/exercice8-consommation-energetique.pdf'
+            };
+
+            const url = exerciseUrls[exerciceId];
+            if (url) {
+                // Créer un lien temporaire pour le téléchargement
+                const link = document.createElement('a');
+                link.href = url;
+                link.download = url.split('/').pop(); // Nom du fichier
+                document.body.appendChild(link);
+                link.click();
+                document.body.removeChild(link);
+            } else {
+                // Si le fichier n'existe pas encore, afficher un message
+                alert('Exercice en cours de préparation. Veuillez contacter votre formateur.');
+            }
+        }
+
+        function downloadAllExercises() {
+            // Télécharger le pack complet
+            const packUrl = 'exercices/pack-complet-exercices-mathematiques.zip';
+            const link = document.createElement('a');
+            link.href = packUrl;
+            link.download = 'pack-complet-exercices-mathematiques.zip';
+            document.body.appendChild(link);
+            link.click();
+            document.body.removeChild(link);
+        }
+
+        // Animation smooth pour les cartes au survol
+        document.addEventListener('DOMContentLoaded', function() {
+            const cards = document.querySelectorAll('.rule-card, .exercise-card');
+            
+            cards.forEach(card => {
+                card.addEventListener('mouseenter', function() {
+                    this.style.transform = 'translateY(-10px) scale(1.02)';
+                });
+                
+                card.addEventListener('mouseleave', function() {
+                    this.style.transform = 'translateY(0) scale(1)';
+                });
+            });
+        });
+    </script>
+</body>
+</html>
